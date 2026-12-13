@@ -17,7 +17,7 @@ struct AuthorizationView: View {
             VStack(spacing: 8) {
                 Text("DeepFocus")
                     .font(.largeTitle.bold())
-                Text("Block distracting apps automatically whenever an iOS Focus is on.")
+                Text("Block distracting apps whenever you need to focus.")
                     .font(.body)
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
@@ -26,7 +26,7 @@ struct AuthorizationView: View {
             VStack(alignment: .leading, spacing: 12) {
                 Label("Uses Screen Time to restrict the apps you choose.", systemImage: "hourglass")
                 Label("Your app selection never leaves this device.", systemImage: "lock.shield")
-                Label("Connects to Focus through Focus Filters.", systemImage: "moon")
+                Label("Start and stop blocking from Control Center.", systemImage: "switch.2")
             }
             .font(.subheadline)
             .padding()

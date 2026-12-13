@@ -62,15 +62,18 @@ struct ProfileDetailView: View {
                                                     .font(.subheadline)
                                             }
                                             .foregroundStyle(.secondary)
-                                        } else {
-                                            HStack(spacing: 8) {
-                                                Image(systemName: profile.mode == .allowOnly ? "checkmark.shield.fill" : "hand.raised.fill")
-                                                    .font(.subheadline.weight(.semibold))
-                                                    .foregroundStyle(profile.mode == .allowOnly ? .green : .red)
+                                            } else {
+                                                HStack(spacing: 8) {
+                                                    Image(systemName: profile.mode == .allowOnly ? "checkmark.shield.fill" : "hand.raised.fill")
+                                                        .font(.subheadline.weight(.semibold))
+                                                        .foregroundStyle(profile.mode == .allowOnly ? .green : .red)
 
-                                                StackedSelectionIcons(selection: profile.selection)
+                                                    StackedSelectionIcons(
+                                                        selection: profile.selection,
+                                                        sampleAppIDs: profile.sampleAppIDs
+                                                    )
+                                                }
                                             }
-                                        }
                                     }
 
                                     Spacer()
@@ -123,7 +126,7 @@ struct ProfileDetailView: View {
                             isEditingInfo = false
                         }
                     )
-                    .presentationDetents([.medium, .large])
+                    .presentationDetents([.large])
                     .presentationDragIndicator(.visible)
                 }
                 .sheet(isPresented: $isChoosingApps) {
@@ -131,6 +134,7 @@ struct ProfileDetailView: View {
                         ChooseAppsView(
                             mode: modeBinding(for: profile),
                             selection: selectionBinding(for: profile),
+                            sampleAppIDs: sampleAppIDsBinding(for: profile),
                             showDoneButton: true
                         )
                     }
@@ -175,28 +179,43 @@ struct ProfileDetailView: View {
             }
         )
     }
+
+    private func sampleAppIDsBinding(for profile: FocusProfile) -> Binding<Set<String>> {
+        Binding(
+            get: { self.profile?.sampleAppIDs ?? profile.sampleAppIDs },
+            set: { newIDs in
+                var updated = self.profile ?? profile
+                updated.sampleAppIDs = newIDs
+                model.save(updated)
+            }
+        )
+    }
 }
 
 private struct StackedSelectionIcons: View {
     let selection: FamilyActivitySelection
+    let sampleAppIDs: Set<String>
     private let maxVisible = 5
 
     private enum TokenItem: Identifiable {
+        case sample(SampleApp)
         case application(ApplicationToken)
         case category(ActivityCategoryToken)
         case webDomain(WebDomainToken)
 
-        var id: Int {
+        var id: String {
             switch self {
-            case .application(let token): return token.hashValue
-            case .category(let token): return token.hashValue
-            case .webDomain(let token): return token.hashValue
+            case .sample(let app): return "sample-\(app.id)"
+            case .application(let token): return "app-\(token.hashValue)"
+            case .category(let token): return "cat-\(token.hashValue)"
+            case .webDomain(let token): return "web-\(token.hashValue)"
             }
         }
     }
 
     private var allItems: [TokenItem] {
-        selection.applicationTokens.map(TokenItem.application)
+        SampleApp.apps(for: sampleAppIDs).map(TokenItem.sample)
+            + selection.applicationTokens.map(TokenItem.application)
             + selection.categoryTokens.map(TokenItem.category)
             + selection.webDomainTokens.map(TokenItem.webDomain)
     }
@@ -209,6 +228,12 @@ private struct StackedSelectionIcons: View {
             ForEach(items) { item in
                 Group {
                     switch item {
+                    case .sample(let app):
+                        Image(systemName: app.systemImage)
+                            .font(.caption.weight(.semibold))
+                            .foregroundStyle(.white)
+                            .frame(width: 26, height: 26)
+                            .background(app.color, in: Circle())
                     case .application(let token):
                         Label(token).labelStyle(.iconOnly)
                     case .category(let token):
@@ -235,9 +260,11 @@ private struct StackedSelectionIcons: View {
     }
 }
 
-private struct ProfileInfoBottomSheet: View {
+/// Name + icon form shared by "Edit" (Done) and "Create" (Next).
+struct ProfileInfoBottomSheet: View {
     @Binding var name: String
     @Binding var iconName: String
+    var actionTitle: LocalizedStringKey = "Done"
     let onDone: () -> Void
 
     private var isDoneDisabled: Bool {
@@ -248,7 +275,7 @@ private struct ProfileInfoBottomSheet: View {
         VStack(spacing: 0) {
             HStack {
                 Spacer()
-                Button("Done", action: onDone)
+                Button(actionTitle, action: onDone)
                     .font(.headline)
                     .disabled(isDoneDisabled)
             }

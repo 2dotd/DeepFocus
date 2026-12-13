@@ -9,7 +9,9 @@
 /* Begin PBXBuildFile section */
 		0131CC559D49B3773373C662 /* FocusProfileEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7410E17F3656055812C94398 /* FocusProfileEntity.swift */; };
 		04B7A61B7E99DA0F9C8779FB /* DeepFocusKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DBF87AFE661BB80802AD028 /* DeepFocusKit.framework */; };
+		17662C57DC20002F8D38D0BB /* AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7947F57CB5E5C333AAE271EE /* AppPreferences.swift */; };
 		1DC936F1A654344BFC30B66E /* DeepFocusMonitor.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A8F1BBD4EB5FE763A60ADDA1 /* DeepFocusMonitor.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		28EDEF0D86BDE7E44B5DE6FB /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A11B421FF590309FFDC7C2AB /* Localizable.xcstrings */; };
 		2C3047099447568D987FBDBA /* AppBlockingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D1A4C78C78458E0D72B48D1 /* AppBlockingService.swift */; };
 		380CA91FCD4B871949CD239A /* DeepFocusApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84D222BAE9B60F11A5959F4F /* DeepFocusApp.swift */; };
 		3BA2B4C1D17FEC51F25698A7 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E648D0A0F9DF447269A4EBA /* AppModel.swift */; };
@@ -24,19 +26,20 @@
 		714015F96379BCB728843BE9 /* ProfileDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83A2A523B24D2F0A2D8AB125 /* ProfileDetailView.swift */; };
 		720715F63AD4B1C740CFA312 /* DeepFocusKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DBF87AFE661BB80802AD028 /* DeepFocusKit.framework */; };
 		75BA0A8DDB9763FA386C80C2 /* BlockOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95982B69AD0809D4AA6D3F47 /* BlockOptions.swift */; };
-		764834E768EA0B3D417C89B9 /* ProfileEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E974B90A0A44EBED9F44F56 /* ProfileEditorView.swift */; };
 		7AA104FC2BCA519BB07169E1 /* DeepFocusKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DBF87AFE661BB80802AD028 /* DeepFocusKit.framework */; };
 		829556A0ECFF879F4B2F5DE7 /* DeepFocusKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3DBF87AFE661BB80802AD028 /* DeepFocusKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		8C2E95FB19330EA9F442C02A /* FocusProfileFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0529949A4FDA3CD3F4F8AEA /* FocusProfileFilter.swift */; };
 		91F2672E6C43033BF43B03BB /* FocusManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C81B1A92B8DADEB178AC8410 /* FocusManager.swift */; };
+		988BE14D7D72B5EB58C9E17A /* SettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = C05412E4064BE605F3CDB5B9 /* SettingsSheet.swift */; };
 		9F0C14321837BFCA4CA8A094 /* FocusManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05AC79D487C19CDC29D392CB /* FocusManagerTests.swift */; };
+		AD8BDCB1748A79D1D28BF376 /* ProfileIconGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F8A03DC401CC0A4E4E189C4 /* ProfileIconGrid.swift */; };
 		B5084048040A02766B1F53C6 /* ChooseAppsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE2DA4B8A022A30C6DB53345 /* ChooseAppsView.swift */; };
 		B77C78D3A92A8690A56DAA47 /* DeepFocusControls.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9EDA849D0D74CCAA53FA8874 /* DeepFocusControls.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BB943A579C9E7708C1A91A61 /* MockApps.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09CA162EAAE74945BF71F26F /* MockApps.swift */; };
 		C361AF5A3771A76E1666B89D /* DeepFocusControlKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D09CEE29BD96215670949A4 /* DeepFocusControlKind.swift */; };
 		C48AAFD5F44081DF40911D28 /* FocusProfileRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31AA57F3FBB173706213B625 /* FocusProfileRepository.swift */; };
 		CD9AE40527BD55AEBA10F56A /* DeepFocusKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DBF87AFE661BB80802AD028 /* DeepFocusKit.framework */; };
 		CEC9159B996721AF212CB6ED /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A80C8D7FE4542AF867C5E07A /* RootView.swift */; };
-		D1EA2DE393A7B27C6403C7BA /* ActivityLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05100518B3EFA2EA57EACC3A /* ActivityLogView.swift */; };
 		D48217C7E300ACB2180625E8 /* ProfileControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = E55B89085ED7B716D4781E0D /* ProfileControl.swift */; };
 		D7AB8979AF4B2971DEA785E0 /* FocusProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390214CE8588241F3260E201 /* FocusProfile.swift */; };
 		EED0ABCCD4A207039954E906 /* SessionScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1907337021EC44483914F4A7 /* SessionScheduler.swift */; };
@@ -145,9 +148,10 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		05100518B3EFA2EA57EACC3A /* ActivityLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityLogView.swift; sourceTree = "<group>"; };
 		05AC79D487C19CDC29D392CB /* FocusManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusManagerTests.swift; sourceTree = "<group>"; };
+		09CA162EAAE74945BF71F26F /* MockApps.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockApps.swift; sourceTree = "<group>"; };
 		0D7CD77CB04C9EF260EEB45A /* SourceLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourceLabel.swift; sourceTree = "<group>"; };
+		0F8A03DC401CC0A4E4E189C4 /* ProfileIconGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileIconGrid.swift; sourceTree = "<group>"; };
 		122D1A81A9E12E59D548BE84 /* ManagedSettingsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettingsUI.framework; path = System/Library/Frameworks/ManagedSettingsUI.framework; sourceTree = SDKROOT; };
 		163C097DA33649EA65638583 /* AppGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGroup.swift; sourceTree = "<group>"; };
 		17F05C7C8C15BF8E5A0B117C /* DeepFocusShield.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = DeepFocusShield.appex; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -167,7 +171,7 @@
 		6D09CEE29BD96215670949A4 /* DeepFocusControlKind.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepFocusControlKind.swift; sourceTree = "<group>"; };
 		7410E17F3656055812C94398 /* FocusProfileEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusProfileEntity.swift; sourceTree = "<group>"; };
 		743C1186C85A95376725922C /* FocusProfileRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusProfileRepositoryTests.swift; sourceTree = "<group>"; };
-		7E974B90A0A44EBED9F44F56 /* ProfileEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileEditorView.swift; sourceTree = "<group>"; };
+		7947F57CB5E5C333AAE271EE /* AppPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPreferences.swift; sourceTree = "<group>"; };
 		83A2A523B24D2F0A2D8AB125 /* ProfileDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileDetailView.swift; sourceTree = "<group>"; };
 		84D222BAE9B60F11A5959F4F /* DeepFocusApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepFocusApp.swift; sourceTree = "<group>"; };
 		8556EBBCC7D528D40F5E320E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -176,11 +180,13 @@
 		9D1A4C78C78458E0D72B48D1 /* AppBlockingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppBlockingService.swift; sourceTree = "<group>"; };
 		9EDA849D0D74CCAA53FA8874 /* DeepFocusControls.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = DeepFocusControls.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		A0529949A4FDA3CD3F4F8AEA /* FocusProfileFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusProfileFilter.swift; sourceTree = "<group>"; };
+		A11B421FF590309FFDC7C2AB /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		A520177E6AA341249FE820C2 /* TestDoubles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestDoubles.swift; sourceTree = "<group>"; };
 		A7D15C798779D1F29FEB35D2 /* DeepFocusMonitor.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DeepFocusMonitor.entitlements; sourceTree = "<group>"; };
 		A80C8D7FE4542AF867C5E07A /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		A8F1BBD4EB5FE763A60ADDA1 /* DeepFocusMonitor.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = DeepFocusMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		AA08F5ABBB6DC9ACDAD59DD3 /* ProfileListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileListView.swift; sourceTree = "<group>"; };
+		C05412E4064BE605F3CDB5B9 /* SettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsSheet.swift; sourceTree = "<group>"; };
 		C81B1A92B8DADEB178AC8410 /* FocusManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusManager.swift; sourceTree = "<group>"; };
 		E155482BB519951BD41BC2CB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		E3D4CFB24DA85BAF449624A1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -293,13 +299,14 @@
 		39C399E5E4528173FF5527A4 /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				05100518B3EFA2EA57EACC3A /* ActivityLogView.swift */,
 				2D02D4647D68420441B7633B /* AuthorizationView.swift */,
 				EE2DA4B8A022A30C6DB53345 /* ChooseAppsView.swift */,
+				09CA162EAAE74945BF71F26F /* MockApps.swift */,
 				83A2A523B24D2F0A2D8AB125 /* ProfileDetailView.swift */,
-				7E974B90A0A44EBED9F44F56 /* ProfileEditorView.swift */,
+				0F8A03DC401CC0A4E4E189C4 /* ProfileIconGrid.swift */,
 				AA08F5ABBB6DC9ACDAD59DD3 /* ProfileListView.swift */,
 				A80C8D7FE4542AF867C5E07A /* RootView.swift */,
+				C05412E4064BE605F3CDB5B9 /* SettingsSheet.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -377,6 +384,7 @@
 				9099C2713BA24937F7574401 /* DeepFocus-PersonalTeam.entitlements */,
 				65A2731318A8595410467396 /* DeepFocus.entitlements */,
 				21B53B0C46EA088976A83A8B /* Info.plist */,
+				A11B421FF590309FFDC7C2AB /* Localizable.xcstrings */,
 				CDD0BCF8BFD2FBC823AEC3C0 /* App */,
 				39C399E5E4528173FF5527A4 /* Views */,
 			);
@@ -396,6 +404,7 @@
 			isa = PBXGroup;
 			children = (
 				4E648D0A0F9DF447269A4EBA /* AppModel.swift */,
+				7947F57CB5E5C333AAE271EE /* AppPreferences.swift */,
 				84D222BAE9B60F11A5959F4F /* DeepFocusApp.swift */,
 				0D7CD77CB04C9EF260EEB45A /* SourceLabel.swift */,
 			);
@@ -410,6 +419,7 @@
 			buildConfigurationList = 94078EEFA18634E864E64906 /* Build configuration list for PBXNativeTarget "DeepFocus" */;
 			buildPhases = (
 				BC03C9A1C269862A1AC2BC86 /* Sources */,
+				2AE8CD86E437B54855E5348A /* Resources */,
 				F699BAEC52F7AE1C3AD93DFC /* Frameworks */,
 				744DD673F8040128778D2F1B /* Embed Foundation Extensions */,
 				F1E12DCA06E1ECA284CFBECA /* Embed Frameworks */,
@@ -564,6 +574,7 @@
 			knownRegions = (
 				Base,
 				en,
+				vi,
 			);
 			mainGroup = 0A8156F4268CC2CC7884A502;
 			minimizedProjectReferenceProxies = 1;
@@ -581,6 +592,17 @@
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2AE8CD86E437B54855E5348A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				28EDEF0D86BDE7E44B5DE6FB /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		1CE5537F7553A425B7D79F6F /* Sources */ = {
@@ -639,15 +661,17 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D1EA2DE393A7B27C6403C7BA /* ActivityLogView.swift in Sources */,
 				3BA2B4C1D17FEC51F25698A7 /* AppModel.swift in Sources */,
+				17662C57DC20002F8D38D0BB /* AppPreferences.swift in Sources */,
 				50247A0A50EA78045581EF7C /* AuthorizationView.swift in Sources */,
 				B5084048040A02766B1F53C6 /* ChooseAppsView.swift in Sources */,
 				380CA91FCD4B871949CD239A /* DeepFocusApp.swift in Sources */,
+				BB943A579C9E7708C1A91A61 /* MockApps.swift in Sources */,
 				714015F96379BCB728843BE9 /* ProfileDetailView.swift in Sources */,
-				764834E768EA0B3D417C89B9 /* ProfileEditorView.swift in Sources */,
+				AD8BDCB1748A79D1D28BF376 /* ProfileIconGrid.swift in Sources */,
 				FE2780CE102DCD27BF6ACAAE /* ProfileListView.swift in Sources */,
 				CEC9159B996721AF212CB6ED /* RootView.swift in Sources */,
+				988BE14D7D72B5EB58C9E17A /* SettingsSheet.swift in Sources */,
 				61ACDEE87085D6BF028F3C11 /* SourceLabel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

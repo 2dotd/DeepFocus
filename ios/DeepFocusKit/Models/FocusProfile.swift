@@ -13,6 +13,7 @@ public struct FocusProfile: Identifiable, Codable, Equatable {
     public var iconName: String
     public var mode: BlockMode
     public var selection: FamilyActivitySelection
+    public var sampleAppIDs: Set<String>
     public var createdAt: Date
     public var updatedAt: Date
 
@@ -22,6 +23,7 @@ public struct FocusProfile: Identifiable, Codable, Equatable {
         iconName: String = FocusProfile.defaultIconName,
         mode: BlockMode = .block,
         selection: FamilyActivitySelection = FamilyActivitySelection(),
+        sampleAppIDs: Set<String> = [],
         createdAt: Date = Date(),
         updatedAt: Date = Date()
     ) {
@@ -30,12 +32,13 @@ public struct FocusProfile: Identifiable, Codable, Equatable {
         self.iconName = iconName
         self.mode = mode
         self.selection = selection
+        self.sampleAppIDs = sampleAppIDs
         self.createdAt = createdAt
         self.updatedAt = updatedAt
     }
 
     private enum CodingKeys: String, CodingKey {
-        case id, name, iconName, mode, selection, createdAt, updatedAt
+        case id, name, iconName, mode, selection, sampleAppIDs, createdAt, updatedAt
     }
 
     public init(from decoder: Decoder) throws {
@@ -45,11 +48,12 @@ public struct FocusProfile: Identifiable, Codable, Equatable {
         iconName = try container.decodeIfPresent(String.self, forKey: .iconName) ?? Self.defaultIconName
         mode = try container.decodeIfPresent(BlockMode.self, forKey: .mode) ?? .block
         selection = try container.decode(FamilyActivitySelection.self, forKey: .selection)
+        sampleAppIDs = try container.decodeIfPresent(Set<String>.self, forKey: .sampleAppIDs) ?? []
         createdAt = try container.decode(Date.self, forKey: .createdAt)
         updatedAt = try container.decode(Date.self, forKey: .updatedAt)
     }
 
-    public var applicationCount: Int { selection.applicationTokens.count }
+    public var applicationCount: Int { selection.applicationTokens.count + sampleAppIDs.count }
     public var categoryCount: Int { selection.categoryTokens.count }
     public var webDomainCount: Int { selection.webDomainTokens.count }
 
