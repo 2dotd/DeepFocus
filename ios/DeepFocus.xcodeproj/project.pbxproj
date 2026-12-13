@@ -1,0 +1,1115 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0131CC559D49B3773373C662 /* FocusProfileEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7410E17F3656055812C94398 /* FocusProfileEntity.swift */; };
+		04B7A61B7E99DA0F9C8779FB /* DeepFocusKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DBF87AFE661BB80802AD028 /* DeepFocusKit.framework */; };
+		1DC936F1A654344BFC30B66E /* DeepFocusMonitor.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A8F1BBD4EB5FE763A60ADDA1 /* DeepFocusMonitor.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		2C3047099447568D987FBDBA /* AppBlockingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D1A4C78C78458E0D72B48D1 /* AppBlockingService.swift */; };
+		380CA91FCD4B871949CD239A /* DeepFocusApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84D222BAE9B60F11A5959F4F /* DeepFocusApp.swift */; };
+		3BA2B4C1D17FEC51F25698A7 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E648D0A0F9DF447269A4EBA /* AppModel.swift */; };
+		467DF7CF5B15617A95BD030B /* ManagedSettingsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 122D1A81A9E12E59D548BE84 /* ManagedSettingsUI.framework */; };
+		491659591B854140B338038D /* TestDoubles.swift in Sources */ = {isa = PBXBuildFile; fileRef = A520177E6AA341249FE820C2 /* TestDoubles.swift */; };
+		50247A0A50EA78045581EF7C /* AuthorizationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D02D4647D68420441B7633B /* AuthorizationView.swift */; };
+		51FC7DBB540DAA7668D7E380 /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 163C097DA33649EA65638583 /* AppGroup.swift */; };
+		5610C31C8A5BAC954DDE5CF8 /* ScreenTimeAuthorization.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8C4ED6BADF6E7204C93A4F5 /* ScreenTimeAuthorization.swift */; };
+		59052ABB7F7C9CE9B97FF5C3 /* DeepFocusMonitorExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4103F8E6F8F53091FDAFF14F /* DeepFocusMonitorExtension.swift */; };
+		61ACDEE87085D6BF028F3C11 /* SourceLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D7CD77CB04C9EF260EEB45A /* SourceLabel.swift */; };
+		661556DC955DFFEAEC7E6CCC /* DeepFocusKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3DBF87AFE661BB80802AD028 /* DeepFocusKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		714015F96379BCB728843BE9 /* ProfileDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83A2A523B24D2F0A2D8AB125 /* ProfileDetailView.swift */; };
+		720715F63AD4B1C740CFA312 /* DeepFocusKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DBF87AFE661BB80802AD028 /* DeepFocusKit.framework */; };
+		75BA0A8DDB9763FA386C80C2 /* BlockOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95982B69AD0809D4AA6D3F47 /* BlockOptions.swift */; };
+		764834E768EA0B3D417C89B9 /* ProfileEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E974B90A0A44EBED9F44F56 /* ProfileEditorView.swift */; };
+		7AA104FC2BCA519BB07169E1 /* DeepFocusKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DBF87AFE661BB80802AD028 /* DeepFocusKit.framework */; };
+		829556A0ECFF879F4B2F5DE7 /* DeepFocusKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3DBF87AFE661BB80802AD028 /* DeepFocusKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		8C2E95FB19330EA9F442C02A /* FocusProfileFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0529949A4FDA3CD3F4F8AEA /* FocusProfileFilter.swift */; };
+		91F2672E6C43033BF43B03BB /* FocusManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C81B1A92B8DADEB178AC8410 /* FocusManager.swift */; };
+		9F0C14321837BFCA4CA8A094 /* FocusManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05AC79D487C19CDC29D392CB /* FocusManagerTests.swift */; };
+		B5084048040A02766B1F53C6 /* ChooseAppsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE2DA4B8A022A30C6DB53345 /* ChooseAppsView.swift */; };
+		B77C78D3A92A8690A56DAA47 /* DeepFocusControls.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9EDA849D0D74CCAA53FA8874 /* DeepFocusControls.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		C361AF5A3771A76E1666B89D /* DeepFocusControlKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D09CEE29BD96215670949A4 /* DeepFocusControlKind.swift */; };
+		C48AAFD5F44081DF40911D28 /* FocusProfileRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31AA57F3FBB173706213B625 /* FocusProfileRepository.swift */; };
+		CD9AE40527BD55AEBA10F56A /* DeepFocusKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DBF87AFE661BB80802AD028 /* DeepFocusKit.framework */; };
+		CEC9159B996721AF212CB6ED /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A80C8D7FE4542AF867C5E07A /* RootView.swift */; };
+		D1EA2DE393A7B27C6403C7BA /* ActivityLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05100518B3EFA2EA57EACC3A /* ActivityLogView.swift */; };
+		D48217C7E300ACB2180625E8 /* ProfileControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = E55B89085ED7B716D4781E0D /* ProfileControl.swift */; };
+		D7AB8979AF4B2971DEA785E0 /* FocusProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390214CE8588241F3260E201 /* FocusProfile.swift */; };
+		EED0ABCCD4A207039954E906 /* SessionScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1907337021EC44483914F4A7 /* SessionScheduler.swift */; };
+		EF838172307221F6083B4BC9 /* FocusProfileRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 743C1186C85A95376725922C /* FocusProfileRepositoryTests.swift */; };
+		F0896007C963510C144BA4C3 /* DeepFocusKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DBF87AFE661BB80802AD028 /* DeepFocusKit.framework */; };
+		F2ED8E07225EFC17C31A522C /* ShieldConfigurationExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25A0416CC639D48C345FB285 /* ShieldConfigurationExtension.swift */; };
+		FB816673E3A2552B718262B9 /* DeepFocusShield.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 17F05C7C8C15BF8E5A0B117C /* DeepFocusShield.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		FE2780CE102DCD27BF6ACAAE /* ProfileListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA08F5ABBB6DC9ACDAD59DD3 /* ProfileListView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1F11B7E2A6ABBE93642A2CA5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D9349EABED99B338334800E5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8271BE6D202F21624BFC8AC9;
+			remoteInfo = DeepFocusShield;
+		};
+		53B2B5439E6A6F6737591555 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D9349EABED99B338334800E5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7E23ECC58335401D0ACB4B6C;
+			remoteInfo = DeepFocusKit;
+		};
+		6B5A812C8065922CE3F81C9B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D9349EABED99B338334800E5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 55F66BD92C1DCFB1E17BCD81;
+			remoteInfo = DeepFocusMonitor;
+		};
+		6E1C8AA2165E2299CBC4BA29 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D9349EABED99B338334800E5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7E23ECC58335401D0ACB4B6C;
+			remoteInfo = DeepFocusKit;
+		};
+		8637226DE6B46F43CEDB8AF3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D9349EABED99B338334800E5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DB5289FE1A7234722FA5B02A;
+			remoteInfo = DeepFocusControls;
+		};
+		916CD166E157F13A5C7A187A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D9349EABED99B338334800E5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7E23ECC58335401D0ACB4B6C;
+			remoteInfo = DeepFocusKit;
+		};
+		AB2B69A80660EB99F4CAC7B9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D9349EABED99B338334800E5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7E23ECC58335401D0ACB4B6C;
+			remoteInfo = DeepFocusKit;
+		};
+		BA87B66D4EF26F8F72B61E5B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D9349EABED99B338334800E5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7E23ECC58335401D0ACB4B6C;
+			remoteInfo = DeepFocusKit;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		672B7ADBFEE2EDFEAA8636C4 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				829556A0ECFF879F4B2F5DE7 /* DeepFocusKit.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		744DD673F8040128778D2F1B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FB816673E3A2552B718262B9 /* DeepFocusShield.appex in Embed Foundation Extensions */,
+				1DC936F1A654344BFC30B66E /* DeepFocusMonitor.appex in Embed Foundation Extensions */,
+				B77C78D3A92A8690A56DAA47 /* DeepFocusControls.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F1E12DCA06E1ECA284CFBECA /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				661556DC955DFFEAEC7E6CCC /* DeepFocusKit.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		05100518B3EFA2EA57EACC3A /* ActivityLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityLogView.swift; sourceTree = "<group>"; };
+		05AC79D487C19CDC29D392CB /* FocusManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusManagerTests.swift; sourceTree = "<group>"; };
+		0D7CD77CB04C9EF260EEB45A /* SourceLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourceLabel.swift; sourceTree = "<group>"; };
+		122D1A81A9E12E59D548BE84 /* ManagedSettingsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettingsUI.framework; path = System/Library/Frameworks/ManagedSettingsUI.framework; sourceTree = SDKROOT; };
+		163C097DA33649EA65638583 /* AppGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGroup.swift; sourceTree = "<group>"; };
+		17F05C7C8C15BF8E5A0B117C /* DeepFocusShield.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = DeepFocusShield.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		1865725B864AC50A526ECCAD /* DeepFocusKitTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = DeepFocusKitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1907337021EC44483914F4A7 /* SessionScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionScheduler.swift; sourceTree = "<group>"; };
+		21B53B0C46EA088976A83A8B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		25A0416CC639D48C345FB285 /* ShieldConfigurationExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShieldConfigurationExtension.swift; sourceTree = "<group>"; };
+		2D02D4647D68420441B7633B /* AuthorizationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthorizationView.swift; sourceTree = "<group>"; };
+		31AA57F3FBB173706213B625 /* FocusProfileRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusProfileRepository.swift; sourceTree = "<group>"; };
+		390214CE8588241F3260E201 /* FocusProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusProfile.swift; sourceTree = "<group>"; };
+		3DBF87AFE661BB80802AD028 /* DeepFocusKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = DeepFocusKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		4103F8E6F8F53091FDAFF14F /* DeepFocusMonitorExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepFocusMonitorExtension.swift; sourceTree = "<group>"; };
+		49AD0E2CC3691404274D906A /* DeepFocusShield-PersonalTeam.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "DeepFocusShield-PersonalTeam.entitlements"; sourceTree = "<group>"; };
+		4E648D0A0F9DF447269A4EBA /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		65A2731318A8595410467396 /* DeepFocus.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DeepFocus.entitlements; sourceTree = "<group>"; };
+		6C474B94255C6C9FD0A721A9 /* DeepFocusControls-PersonalTeam.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "DeepFocusControls-PersonalTeam.entitlements"; sourceTree = "<group>"; };
+		6D09CEE29BD96215670949A4 /* DeepFocusControlKind.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepFocusControlKind.swift; sourceTree = "<group>"; };
+		7410E17F3656055812C94398 /* FocusProfileEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusProfileEntity.swift; sourceTree = "<group>"; };
+		743C1186C85A95376725922C /* FocusProfileRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusProfileRepositoryTests.swift; sourceTree = "<group>"; };
+		7E974B90A0A44EBED9F44F56 /* ProfileEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileEditorView.swift; sourceTree = "<group>"; };
+		83A2A523B24D2F0A2D8AB125 /* ProfileDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileDetailView.swift; sourceTree = "<group>"; };
+		84D222BAE9B60F11A5959F4F /* DeepFocusApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepFocusApp.swift; sourceTree = "<group>"; };
+		8556EBBCC7D528D40F5E320E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		9099C2713BA24937F7574401 /* DeepFocus-PersonalTeam.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "DeepFocus-PersonalTeam.entitlements"; sourceTree = "<group>"; };
+		95982B69AD0809D4AA6D3F47 /* BlockOptions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockOptions.swift; sourceTree = "<group>"; };
+		9D1A4C78C78458E0D72B48D1 /* AppBlockingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppBlockingService.swift; sourceTree = "<group>"; };
+		9EDA849D0D74CCAA53FA8874 /* DeepFocusControls.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = DeepFocusControls.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A0529949A4FDA3CD3F4F8AEA /* FocusProfileFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusProfileFilter.swift; sourceTree = "<group>"; };
+		A520177E6AA341249FE820C2 /* TestDoubles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestDoubles.swift; sourceTree = "<group>"; };
+		A7D15C798779D1F29FEB35D2 /* DeepFocusMonitor.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DeepFocusMonitor.entitlements; sourceTree = "<group>"; };
+		A80C8D7FE4542AF867C5E07A /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		A8F1BBD4EB5FE763A60ADDA1 /* DeepFocusMonitor.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = DeepFocusMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA08F5ABBB6DC9ACDAD59DD3 /* ProfileListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileListView.swift; sourceTree = "<group>"; };
+		C81B1A92B8DADEB178AC8410 /* FocusManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusManager.swift; sourceTree = "<group>"; };
+		E155482BB519951BD41BC2CB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E3D4CFB24DA85BAF449624A1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E522298C61111C9B3EE548D5 /* DeepFocusControls.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DeepFocusControls.entitlements; sourceTree = "<group>"; };
+		E55B89085ED7B716D4781E0D /* ProfileControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileControl.swift; sourceTree = "<group>"; };
+		E62BB57DE15EEFFC5E59272F /* DeepFocusMonitor-PersonalTeam.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "DeepFocusMonitor-PersonalTeam.entitlements"; sourceTree = "<group>"; };
+		E8C4ED6BADF6E7204C93A4F5 /* ScreenTimeAuthorization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTimeAuthorization.swift; sourceTree = "<group>"; };
+		EE2DA4B8A022A30C6DB53345 /* ChooseAppsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChooseAppsView.swift; sourceTree = "<group>"; };
+		FA9B323C2B68DE075F596CB4 /* DeepFocusShield.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DeepFocusShield.entitlements; sourceTree = "<group>"; };
+		FE3D556BFEC97E4BA64F4FC4 /* DeepFocus.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = DeepFocus.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		32666985FFF346F61DACF079 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				720715F63AD4B1C740CFA312 /* DeepFocusKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4ED604C130246E242CDA0B24 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0896007C963510C144BA4C3 /* DeepFocusKit.framework in Frameworks */,
+				467DF7CF5B15617A95BD030B /* ManagedSettingsUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		747BBBFD5982A894D1C3FB35 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				04B7A61B7E99DA0F9C8779FB /* DeepFocusKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D1CE31D6A75542B6E47A7F36 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CD9AE40527BD55AEBA10F56A /* DeepFocusKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F699BAEC52F7AE1C3AD93DFC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7AA104FC2BCA519BB07169E1 /* DeepFocusKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0A8156F4268CC2CC7884A502 = {
+			isa = PBXGroup;
+			children = (
+				AE4FB56FDBB8DFEED3EE51D1 /* DeepFocus */,
+				AA6382CD2C9CE5A5AE89C48D /* DeepFocusControls */,
+				1462752627E961E03F3A36F5 /* DeepFocusKit */,
+				231F1C58BDFED52B11847FD2 /* DeepFocusKitTests */,
+				665C10F4757755635A8A4925 /* DeepFocusMonitor */,
+				94033165710A34F84D5F25B5 /* DeepFocusShield */,
+				38BF00F2B0BA1FCD834E9FB8 /* Frameworks */,
+				67D723A171B782167EB55DB0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1462752627E961E03F3A36F5 /* DeepFocusKit */ = {
+			isa = PBXGroup;
+			children = (
+				9D6F7DC1E22786EF0BA743FF /* Models */,
+				BE0A3C3FD1E8B2D0DDE4E315 /* Repository */,
+				9DEACE982B42AE08D67B92B3 /* Services */,
+				348BD4A93C7B9C9DDDDA5F6C /* Support */,
+			);
+			path = DeepFocusKit;
+			sourceTree = "<group>";
+		};
+		231F1C58BDFED52B11847FD2 /* DeepFocusKitTests */ = {
+			isa = PBXGroup;
+			children = (
+				05AC79D487C19CDC29D392CB /* FocusManagerTests.swift */,
+				743C1186C85A95376725922C /* FocusProfileRepositoryTests.swift */,
+				A520177E6AA341249FE820C2 /* TestDoubles.swift */,
+			);
+			path = DeepFocusKitTests;
+			sourceTree = "<group>";
+		};
+		348BD4A93C7B9C9DDDDA5F6C /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				163C097DA33649EA65638583 /* AppGroup.swift */,
+				6D09CEE29BD96215670949A4 /* DeepFocusControlKind.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		38BF00F2B0BA1FCD834E9FB8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				122D1A81A9E12E59D548BE84 /* ManagedSettingsUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		39C399E5E4528173FF5527A4 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				05100518B3EFA2EA57EACC3A /* ActivityLogView.swift */,
+				2D02D4647D68420441B7633B /* AuthorizationView.swift */,
+				EE2DA4B8A022A30C6DB53345 /* ChooseAppsView.swift */,
+				83A2A523B24D2F0A2D8AB125 /* ProfileDetailView.swift */,
+				7E974B90A0A44EBED9F44F56 /* ProfileEditorView.swift */,
+				AA08F5ABBB6DC9ACDAD59DD3 /* ProfileListView.swift */,
+				A80C8D7FE4542AF867C5E07A /* RootView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		665C10F4757755635A8A4925 /* DeepFocusMonitor */ = {
+			isa = PBXGroup;
+			children = (
+				E62BB57DE15EEFFC5E59272F /* DeepFocusMonitor-PersonalTeam.entitlements */,
+				A7D15C798779D1F29FEB35D2 /* DeepFocusMonitor.entitlements */,
+				4103F8E6F8F53091FDAFF14F /* DeepFocusMonitorExtension.swift */,
+				8556EBBCC7D528D40F5E320E /* Info.plist */,
+			);
+			path = DeepFocusMonitor;
+			sourceTree = "<group>";
+		};
+		67D723A171B782167EB55DB0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FE3D556BFEC97E4BA64F4FC4 /* DeepFocus.app */,
+				9EDA849D0D74CCAA53FA8874 /* DeepFocusControls.appex */,
+				3DBF87AFE661BB80802AD028 /* DeepFocusKit.framework */,
+				1865725B864AC50A526ECCAD /* DeepFocusKitTests.xctest */,
+				A8F1BBD4EB5FE763A60ADDA1 /* DeepFocusMonitor.appex */,
+				17F05C7C8C15BF8E5A0B117C /* DeepFocusShield.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		94033165710A34F84D5F25B5 /* DeepFocusShield */ = {
+			isa = PBXGroup;
+			children = (
+				49AD0E2CC3691404274D906A /* DeepFocusShield-PersonalTeam.entitlements */,
+				FA9B323C2B68DE075F596CB4 /* DeepFocusShield.entitlements */,
+				E3D4CFB24DA85BAF449624A1 /* Info.plist */,
+				25A0416CC639D48C345FB285 /* ShieldConfigurationExtension.swift */,
+			);
+			path = DeepFocusShield;
+			sourceTree = "<group>";
+		};
+		9D6F7DC1E22786EF0BA743FF /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				390214CE8588241F3260E201 /* FocusProfile.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		9DEACE982B42AE08D67B92B3 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				9D1A4C78C78458E0D72B48D1 /* AppBlockingService.swift */,
+				C81B1A92B8DADEB178AC8410 /* FocusManager.swift */,
+				E8C4ED6BADF6E7204C93A4F5 /* ScreenTimeAuthorization.swift */,
+				1907337021EC44483914F4A7 /* SessionScheduler.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AA6382CD2C9CE5A5AE89C48D /* DeepFocusControls */ = {
+			isa = PBXGroup;
+			children = (
+				95982B69AD0809D4AA6D3F47 /* BlockOptions.swift */,
+				6C474B94255C6C9FD0A721A9 /* DeepFocusControls-PersonalTeam.entitlements */,
+				E522298C61111C9B3EE548D5 /* DeepFocusControls.entitlements */,
+				7410E17F3656055812C94398 /* FocusProfileEntity.swift */,
+				E155482BB519951BD41BC2CB /* Info.plist */,
+				E55B89085ED7B716D4781E0D /* ProfileControl.swift */,
+			);
+			path = DeepFocusControls;
+			sourceTree = "<group>";
+		};
+		AE4FB56FDBB8DFEED3EE51D1 /* DeepFocus */ = {
+			isa = PBXGroup;
+			children = (
+				9099C2713BA24937F7574401 /* DeepFocus-PersonalTeam.entitlements */,
+				65A2731318A8595410467396 /* DeepFocus.entitlements */,
+				21B53B0C46EA088976A83A8B /* Info.plist */,
+				CDD0BCF8BFD2FBC823AEC3C0 /* App */,
+				39C399E5E4528173FF5527A4 /* Views */,
+			);
+			path = DeepFocus;
+			sourceTree = "<group>";
+		};
+		BE0A3C3FD1E8B2D0DDE4E315 /* Repository */ = {
+			isa = PBXGroup;
+			children = (
+				A0529949A4FDA3CD3F4F8AEA /* FocusProfileFilter.swift */,
+				31AA57F3FBB173706213B625 /* FocusProfileRepository.swift */,
+			);
+			path = Repository;
+			sourceTree = "<group>";
+		};
+		CDD0BCF8BFD2FBC823AEC3C0 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4E648D0A0F9DF447269A4EBA /* AppModel.swift */,
+				84D222BAE9B60F11A5959F4F /* DeepFocusApp.swift */,
+				0D7CD77CB04C9EF260EEB45A /* SourceLabel.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		45FE00F3CF3D513A2CEC3A29 /* DeepFocus */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 94078EEFA18634E864E64906 /* Build configuration list for PBXNativeTarget "DeepFocus" */;
+			buildPhases = (
+				BC03C9A1C269862A1AC2BC86 /* Sources */,
+				F699BAEC52F7AE1C3AD93DFC /* Frameworks */,
+				744DD673F8040128778D2F1B /* Embed Foundation Extensions */,
+				F1E12DCA06E1ECA284CFBECA /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B4EB1B0457D58F39529B67D2 /* PBXTargetDependency */,
+				6A35051A6D3CEC37B408FE95 /* PBXTargetDependency */,
+				CC105B395D53429FF43E4C7E /* PBXTargetDependency */,
+				3D7AC2CCEAFED6098B8AF339 /* PBXTargetDependency */,
+			);
+			name = DeepFocus;
+			packageProductDependencies = (
+			);
+			productName = DeepFocus;
+			productReference = FE3D556BFEC97E4BA64F4FC4 /* DeepFocus.app */;
+			productType = "com.apple.product-type.application";
+		};
+		55F66BD92C1DCFB1E17BCD81 /* DeepFocusMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 54F749E7735D4886B842F390 /* Build configuration list for PBXNativeTarget "DeepFocusMonitor" */;
+			buildPhases = (
+				1CE5537F7553A425B7D79F6F /* Sources */,
+				32666985FFF346F61DACF079 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DAC7953656693E2EA282C868 /* PBXTargetDependency */,
+			);
+			name = DeepFocusMonitor;
+			packageProductDependencies = (
+			);
+			productName = DeepFocusMonitor;
+			productReference = A8F1BBD4EB5FE763A60ADDA1 /* DeepFocusMonitor.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		7E23ECC58335401D0ACB4B6C /* DeepFocusKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B592150C3F06D0E305D0ECE5 /* Build configuration list for PBXNativeTarget "DeepFocusKit" */;
+			buildPhases = (
+				8E6E1F8CF196BAAB1E48E949 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DeepFocusKit;
+			packageProductDependencies = (
+			);
+			productName = DeepFocusKit;
+			productReference = 3DBF87AFE661BB80802AD028 /* DeepFocusKit.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		8271BE6D202F21624BFC8AC9 /* DeepFocusShield */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A5773225D1999DA65FE6E1F /* Build configuration list for PBXNativeTarget "DeepFocusShield" */;
+			buildPhases = (
+				AD761C9E2D0DDA74586B73F5 /* Sources */,
+				4ED604C130246E242CDA0B24 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				463A2143D59E18A457F9184F /* PBXTargetDependency */,
+			);
+			name = DeepFocusShield;
+			packageProductDependencies = (
+			);
+			productName = DeepFocusShield;
+			productReference = 17F05C7C8C15BF8E5A0B117C /* DeepFocusShield.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		9C1B9136B4E465847217600A /* DeepFocusKitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6F9AD2DD052DF48EB4581E5B /* Build configuration list for PBXNativeTarget "DeepFocusKitTests" */;
+			buildPhases = (
+				647FDC5CEE71D0752AFC99FB /* Sources */,
+				D1CE31D6A75542B6E47A7F36 /* Frameworks */,
+				672B7ADBFEE2EDFEAA8636C4 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3A312ED12168ED58F1F48A0E /* PBXTargetDependency */,
+			);
+			name = DeepFocusKitTests;
+			packageProductDependencies = (
+			);
+			productName = DeepFocusKitTests;
+			productReference = 1865725B864AC50A526ECCAD /* DeepFocusKitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DB5289FE1A7234722FA5B02A /* DeepFocusControls */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 466F91DE55936E5CB1B0F09C /* Build configuration list for PBXNativeTarget "DeepFocusControls" */;
+			buildPhases = (
+				88C2EB4EDE2124DE5D71712E /* Sources */,
+				747BBBFD5982A894D1C3FB35 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A1B9407324A9163906DB3E48 /* PBXTargetDependency */,
+			);
+			name = DeepFocusControls;
+			packageProductDependencies = (
+			);
+			productName = DeepFocusControls;
+			productReference = 9EDA849D0D74CCAA53FA8874 /* DeepFocusControls.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D9349EABED99B338334800E5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					45FE00F3CF3D513A2CEC3A29 = {
+						DevelopmentTeam = 7M67NUL3RJ;
+						ProvisioningStyle = Automatic;
+					};
+					55F66BD92C1DCFB1E17BCD81 = {
+						DevelopmentTeam = 7M67NUL3RJ;
+						ProvisioningStyle = Automatic;
+					};
+					7E23ECC58335401D0ACB4B6C = {
+						DevelopmentTeam = 7M67NUL3RJ;
+						ProvisioningStyle = Automatic;
+					};
+					8271BE6D202F21624BFC8AC9 = {
+						DevelopmentTeam = 7M67NUL3RJ;
+						ProvisioningStyle = Automatic;
+					};
+					9C1B9136B4E465847217600A = {
+						DevelopmentTeam = 7M67NUL3RJ;
+						ProvisioningStyle = Automatic;
+					};
+					DB5289FE1A7234722FA5B02A = {
+						DevelopmentTeam = 7M67NUL3RJ;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 5C5526742693FFD0A76A334F /* Build configuration list for PBXProject "DeepFocus" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0A8156F4268CC2CC7884A502;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 67D723A171B782167EB55DB0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7E23ECC58335401D0ACB4B6C /* DeepFocusKit */,
+				45FE00F3CF3D513A2CEC3A29 /* DeepFocus */,
+				8271BE6D202F21624BFC8AC9 /* DeepFocusShield */,
+				55F66BD92C1DCFB1E17BCD81 /* DeepFocusMonitor */,
+				DB5289FE1A7234722FA5B02A /* DeepFocusControls */,
+				9C1B9136B4E465847217600A /* DeepFocusKitTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1CE5537F7553A425B7D79F6F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				59052ABB7F7C9CE9B97FF5C3 /* DeepFocusMonitorExtension.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		647FDC5CEE71D0752AFC99FB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9F0C14321837BFCA4CA8A094 /* FocusManagerTests.swift in Sources */,
+				EF838172307221F6083B4BC9 /* FocusProfileRepositoryTests.swift in Sources */,
+				491659591B854140B338038D /* TestDoubles.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88C2EB4EDE2124DE5D71712E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				75BA0A8DDB9763FA386C80C2 /* BlockOptions.swift in Sources */,
+				0131CC559D49B3773373C662 /* FocusProfileEntity.swift in Sources */,
+				D48217C7E300ACB2180625E8 /* ProfileControl.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8E6E1F8CF196BAAB1E48E949 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2C3047099447568D987FBDBA /* AppBlockingService.swift in Sources */,
+				51FC7DBB540DAA7668D7E380 /* AppGroup.swift in Sources */,
+				C361AF5A3771A76E1666B89D /* DeepFocusControlKind.swift in Sources */,
+				91F2672E6C43033BF43B03BB /* FocusManager.swift in Sources */,
+				D7AB8979AF4B2971DEA785E0 /* FocusProfile.swift in Sources */,
+				8C2E95FB19330EA9F442C02A /* FocusProfileFilter.swift in Sources */,
+				C48AAFD5F44081DF40911D28 /* FocusProfileRepository.swift in Sources */,
+				5610C31C8A5BAC954DDE5CF8 /* ScreenTimeAuthorization.swift in Sources */,
+				EED0ABCCD4A207039954E906 /* SessionScheduler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD761C9E2D0DDA74586B73F5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2ED8E07225EFC17C31A522C /* ShieldConfigurationExtension.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC03C9A1C269862A1AC2BC86 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1EA2DE393A7B27C6403C7BA /* ActivityLogView.swift in Sources */,
+				3BA2B4C1D17FEC51F25698A7 /* AppModel.swift in Sources */,
+				50247A0A50EA78045581EF7C /* AuthorizationView.swift in Sources */,
+				B5084048040A02766B1F53C6 /* ChooseAppsView.swift in Sources */,
+				380CA91FCD4B871949CD239A /* DeepFocusApp.swift in Sources */,
+				714015F96379BCB728843BE9 /* ProfileDetailView.swift in Sources */,
+				764834E768EA0B3D417C89B9 /* ProfileEditorView.swift in Sources */,
+				FE2780CE102DCD27BF6ACAAE /* ProfileListView.swift in Sources */,
+				CEC9159B996721AF212CB6ED /* RootView.swift in Sources */,
+				61ACDEE87085D6BF028F3C11 /* SourceLabel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3A312ED12168ED58F1F48A0E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7E23ECC58335401D0ACB4B6C /* DeepFocusKit */;
+			targetProxy = AB2B69A80660EB99F4CAC7B9 /* PBXContainerItemProxy */;
+		};
+		3D7AC2CCEAFED6098B8AF339 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DB5289FE1A7234722FA5B02A /* DeepFocusControls */;
+			targetProxy = 8637226DE6B46F43CEDB8AF3 /* PBXContainerItemProxy */;
+		};
+		463A2143D59E18A457F9184F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7E23ECC58335401D0ACB4B6C /* DeepFocusKit */;
+			targetProxy = BA87B66D4EF26F8F72B61E5B /* PBXContainerItemProxy */;
+		};
+		6A35051A6D3CEC37B408FE95 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8271BE6D202F21624BFC8AC9 /* DeepFocusShield */;
+			targetProxy = 1F11B7E2A6ABBE93642A2CA5 /* PBXContainerItemProxy */;
+		};
+		A1B9407324A9163906DB3E48 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7E23ECC58335401D0ACB4B6C /* DeepFocusKit */;
+			targetProxy = 53B2B5439E6A6F6737591555 /* PBXContainerItemProxy */;
+		};
+		B4EB1B0457D58F39529B67D2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7E23ECC58335401D0ACB4B6C /* DeepFocusKit */;
+			targetProxy = 916CD166E157F13A5C7A187A /* PBXContainerItemProxy */;
+		};
+		CC105B395D53429FF43E4C7E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 55F66BD92C1DCFB1E17BCD81 /* DeepFocusMonitor */;
+			targetProxy = 6B5A812C8065922CE3F81C9B /* PBXContainerItemProxy */;
+		};
+		DAC7953656693E2EA282C868 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7E23ECC58335401D0ACB4B6C /* DeepFocusKit */;
+			targetProxy = 6E1C8AA2165E2299CBC4BA29 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		04A5BBEBB8CFD56ED961A897 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "DeepFocusMonitor/DeepFocusMonitor$(ENTITLEMENTS_SUFFIX).entitlements";
+				INFOPLIST_FILE = DeepFocusMonitor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.votiendat.deepfocus.monitor;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		1905DC802A640258110744A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "DeepFocusControls/DeepFocusControls$(ENTITLEMENTS_SUFFIX).entitlements";
+				INFOPLIST_FILE = DeepFocusControls/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.votiendat.deepfocus.controls;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2D42ED720226E2C81B65BBF1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "DeepFocusShield/DeepFocusShield$(ENTITLEMENTS_SUFFIX).entitlements";
+				INFOPLIST_FILE = DeepFocusShield/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.votiendat.deepfocus.shield;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2EA3060EFA7A5D485DB8D717 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.votiendat.deepfocus.kit-tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		35D562AFC1DDB7BE7190022D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "DeepFocusShield/DeepFocusShield$(ENTITLEMENTS_SUFFIX).entitlements";
+				INFOPLIST_FILE = DeepFocusShield/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.votiendat.deepfocus.shield;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		43666C341DB6D482A9752416 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "DeepFocusControls/DeepFocusControls$(ENTITLEMENTS_SUFFIX).entitlements";
+				INFOPLIST_FILE = DeepFocusControls/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.votiendat.deepfocus.controls;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5D01FEC2D0496A652697DA61 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_ENTITLEMENTS = "DeepFocus/DeepFocus$(ENTITLEMENTS_SUFFIX).entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = DeepFocus/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.votiendat.deepfocus;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6414103F9C1901665EA7F991 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_GROUP_ID = group.com.votiendat.deepfocus;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 7M67NUL3RJ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENTITLEMENTS_SUFFIX = "";
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		69AA758AC23B991F6EF6C3EC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.votiendat.deepfocus.kit;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		7AD5A45D6A4C122F88867906 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "DeepFocusMonitor/DeepFocusMonitor$(ENTITLEMENTS_SUFFIX).entitlements";
+				INFOPLIST_FILE = DeepFocusMonitor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.votiendat.deepfocus.monitor;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A71B1D718A8299BEC40F1D53 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.votiendat.deepfocus.kit;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		ADA0504E5175EBB83ACE9628 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.votiendat.deepfocus.kit-tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BE0AC7A3ACD47868A5F3AE34 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_GROUP_ID = group.com.votiendat.deepfocus;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 7M67NUL3RJ;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENTITLEMENTS_SUFFIX = "";
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F45E178D9FDB6B860472668A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_ENTITLEMENTS = "DeepFocus/DeepFocus$(ENTITLEMENTS_SUFFIX).entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = DeepFocus/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.votiendat.deepfocus;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A5773225D1999DA65FE6E1F /* Build configuration list for PBXNativeTarget "DeepFocusShield" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2D42ED720226E2C81B65BBF1 /* Debug */,
+				35D562AFC1DDB7BE7190022D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		466F91DE55936E5CB1B0F09C /* Build configuration list for PBXNativeTarget "DeepFocusControls" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1905DC802A640258110744A3 /* Debug */,
+				43666C341DB6D482A9752416 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		54F749E7735D4886B842F390 /* Build configuration list for PBXNativeTarget "DeepFocusMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7AD5A45D6A4C122F88867906 /* Debug */,
+				04A5BBEBB8CFD56ED961A897 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5C5526742693FFD0A76A334F /* Build configuration list for PBXProject "DeepFocus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6414103F9C1901665EA7F991 /* Debug */,
+				BE0AC7A3ACD47868A5F3AE34 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6F9AD2DD052DF48EB4581E5B /* Build configuration list for PBXNativeTarget "DeepFocusKitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADA0504E5175EBB83ACE9628 /* Debug */,
+				2EA3060EFA7A5D485DB8D717 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		94078EEFA18634E864E64906 /* Build configuration list for PBXNativeTarget "DeepFocus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5D01FEC2D0496A652697DA61 /* Debug */,
+				F45E178D9FDB6B860472668A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B592150C3F06D0E305D0ECE5 /* Build configuration list for PBXNativeTarget "DeepFocusKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A71B1D718A8299BEC40F1D53 /* Debug */,
+				69AA758AC23B991F6EF6C3EC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D9349EABED99B338334800E5 /* Project object */;
+}
