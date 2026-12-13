@@ -10,6 +10,7 @@ struct ProfileDetailView: View {
 
     @State private var isEditingInfo = false
     @State private var isChoosingApps = false
+    @State private var isOptionsPresented = false
     @State private var isDeleteConfirmPresented = false
     @State private var draftName = ""
     @State private var draftIcon = FocusProfile.defaultIconName
@@ -31,7 +32,7 @@ struct ProfileDetailView: View {
                                 .background(.indigo.opacity(0.14), in: Circle())
 
                             Text(profile.name)
-                                .font(.title.bold())
+                                .font(.title)
                                 .multilineTextAlignment(.center)
 
                             Button("Edit") {
@@ -39,63 +40,86 @@ struct ProfileDetailView: View {
                                 draftIcon = profile.iconName
                                 isEditingInfo = true
                             }
-                            .font(.subheadline.weight(.medium))
+                            .font(.subheadline)
                             .foregroundStyle(.indigo)
                         }
                         .padding(.top, 20)
 
                         VStack(spacing: 12) {
-                            Button {
-                                isChoosingApps = true
-                            } label: {
-                                HStack(spacing: 12) {
-                                    VStack(alignment: .leading, spacing: 8) {
-                                        Text("Choose Apps")
-                                            .font(.headline)
-                                            .foregroundStyle(.primary)
+                            // One card: Apps on top, Options underneath, split by a divider.
+                            VStack(spacing: 0) {
+                                Button {
+                                    isChoosingApps = true
+                                } label: {
+                                    HStack(spacing: 12) {
+                                        VStack(alignment: .leading, spacing: 8) {
+                                            Text("Apps")
+                                                .foregroundStyle(.primary)
 
-                                        if profile.isEmpty {
-                                            HStack(spacing: 6) {
-                                                Image(systemName: "app")
-                                                    .font(.subheadline)
-                                                Text("None app")
-                                                    .font(.subheadline)
-                                            }
-                                            .foregroundStyle(.secondary)
-                                            } else {
-                                                HStack(spacing: 8) {
-                                                    Image(systemName: profile.mode == .allowOnly ? "checkmark.shield.fill" : "hand.raised.fill")
-                                                        .font(.subheadline.weight(.semibold))
-                                                        .foregroundStyle(profile.mode == .allowOnly ? .green : .red)
-
-                                                    StackedSelectionIcons(
-                                                        selection: profile.selection,
-                                                        sampleAppIDs: profile.sampleAppIDs
-                                                    )
+                                            if profile.isEmpty {
+                                                HStack(spacing: 6) {
+                                                    Image(systemName: "app")
+                                                        .font(.subheadline)
+                                                    Text("None app")
+                                                        .font(.subheadline)
                                                 }
-                                            }
+                                                .foregroundStyle(.secondary)
+                                                } else {
+                                                    HStack(spacing: 8) {
+                                                        Image(systemName: profile.mode == .allowOnly ? "checkmark.shield.fill" : "hand.raised.fill")
+                                                            .font(.subheadline.weight(.semibold))
+                                                            .foregroundStyle(profile.mode == .allowOnly ? .green : .red)
+
+                                                        StackedSelectionIcons(
+                                                            selection: profile.selection,
+                                                            sampleAppIDs: profile.sampleAppIDs
+                                                        )
+                                                    }
+                                                }
+                                        }
+
+                                        Spacer()
+
+                                        Image(systemName: "chevron.right")
+                                            .font(.subheadline.weight(.semibold))
+                                            .foregroundStyle(.secondary)
                                     }
-
-                                    Spacer()
-
-                                    Image(systemName: "chevron.right")
-                                        .font(.subheadline.weight(.semibold))
-                                        .foregroundStyle(.secondary)
+                                    .padding()
+                                    .contentShape(Rectangle())
                                 }
-                                .padding()
-                                .frame(maxWidth: .infinity)
-                                .background(
-                                    Color(.secondarySystemGroupedBackground),
-                                    in: RoundedRectangle(cornerRadius: 14, style: .continuous)
-                                )
+                                .buttonStyle(.plain)
+
+                                Divider()
+                                    .padding(.leading)
+
+                                Button {
+                                    isOptionsPresented = true
+                                } label: {
+                                    HStack(spacing: 12) {
+                                        Text("Options")
+                                            .foregroundStyle(.primary)
+                                        Spacer()
+                                        Image(systemName: "chevron.right")
+                                            .font(.subheadline.weight(.semibold))
+                                            .foregroundStyle(.secondary)
+                                    }
+                                    .padding()
+                                    .contentShape(Rectangle())
+                                }
+                                .buttonStyle(.plain)
                             }
-                            .buttonStyle(.plain)
+                            .frame(maxWidth: .infinity)
+                            .background(
+                                Color(.secondarySystemGroupedBackground),
+                                in: RoundedRectangle(cornerRadius: 14, style: .continuous)
+                            )
+
+                            BlockDurationCard(duration: durationBinding(for: profile))
 
                             Button(role: .destructive) {
                                 isDeleteConfirmPresented = true
                             } label: {
                                 Text("Delete")
-                                    .font(.headline)
                                     .foregroundStyle(.red)
                                     .frame(maxWidth: .infinity)
                                     .padding()
@@ -129,6 +153,12 @@ struct ProfileDetailView: View {
                     .presentationDetents([.large])
                     .presentationDragIndicator(.visible)
                 }
+                .sheet(isPresented: $isOptionsPresented) {
+                    ProfileOptionsSheet(
+                        showOnLockScreen: optionBinding(for: profile, \.showOnLockScreen),
+                        hidesNotificationBadges: optionBinding(for: profile, \.hidesNotificationBadges)
+                    )
+                }
                 .sheet(isPresented: $isChoosingApps) {
                     NavigationStack {
                         ChooseAppsView(
@@ -156,6 +186,31 @@ struct ProfileDetailView: View {
                 ContentUnavailableView("Profile not found", systemImage: "moon.zzz")
             }
         }
+    }
+
+    private func optionBinding(
+        for profile: FocusProfile,
+        _ keyPath: WritableKeyPath<FocusProfile, Bool>
+    ) -> Binding<Bool> {
+        Binding(
+            get: { (self.profile ?? profile)[keyPath: keyPath] },
+            set: { newValue in
+                var updated = self.profile ?? profile
+                updated[keyPath: keyPath] = newValue
+                model.save(updated)
+            }
+        )
+    }
+
+    private func durationBinding(for profile: FocusProfile) -> Binding<TimeInterval?> {
+        Binding(
+            get: { self.profile?.blockDuration ?? profile.blockDuration },
+            set: { newDuration in
+                var updated = self.profile ?? profile
+                updated.blockDuration = newDuration
+                model.save(updated)
+            }
+        )
     }
 
     private func modeBinding(for profile: FocusProfile) -> Binding<BlockMode> {
@@ -189,6 +244,55 @@ struct ProfileDetailView: View {
                 model.save(updated)
             }
         )
+    }
+}
+
+/// "Block for" row: how long a session lasts when this profile is started.
+private struct BlockDurationCard: View {
+    @Binding var duration: TimeInterval?
+    @Environment(\.locale) private var locale
+
+    var body: some View {
+        HStack(spacing: 12) {
+            Image(systemName: "timer")
+                .font(.body.weight(.semibold))
+                .foregroundStyle(.indigo)
+                .frame(width: 28, height: 28)
+                .background(.indigo.opacity(0.12), in: RoundedRectangle(cornerRadius: 8, style: .continuous))
+
+            Text("Block for")
+
+            Spacer()
+
+            Menu {
+                Picker("Block for", selection: $duration) {
+                    ForEach(FocusProfile.durationPresets, id: \.self) { preset in
+                        label(for: preset).tag(preset)
+                    }
+                }
+            } label: {
+                HStack(spacing: 4) {
+                    label(for: duration)
+                    Image(systemName: "chevron.up.chevron.down")
+                        .font(.caption.weight(.semibold))
+                }
+                .font(.subheadline)
+                .foregroundStyle(.indigo)
+            }
+        }
+        .padding()
+        .frame(maxWidth: .infinity)
+        .background(
+            Color(.secondarySystemGroupedBackground),
+            in: RoundedRectangle(cornerRadius: 14, style: .continuous)
+        )
+    }
+
+    /// "Until turned off", "30 minutes", "2 hours" in the app's language.
+    private func label(for preset: TimeInterval?) -> Text {
+        guard let preset else { return Text("Until turned off") }
+        let style = Duration.UnitsFormatStyle(allowedUnits: [.hours, .minutes], width: .wide).locale(locale)
+        return Text(Duration.seconds(preset).formatted(style))
     }
 }
 
@@ -250,7 +354,7 @@ private struct StackedSelectionIcons: View {
 
             if overflow > 0 {
                 Text("+\(overflow)")
-                    .font(.caption2.bold())
+                    .font(.caption2)
                     .foregroundStyle(.secondary)
                     .frame(width: 26, height: 26)
                     .background(Color(.tertiarySystemGroupedBackground), in: Circle())
@@ -276,7 +380,6 @@ struct ProfileInfoBottomSheet: View {
             HStack {
                 Spacer()
                 Button(actionTitle, action: onDone)
-                    .font(.headline)
                     .disabled(isDoneDisabled)
             }
             .padding(.horizontal)

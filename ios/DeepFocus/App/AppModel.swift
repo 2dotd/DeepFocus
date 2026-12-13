@@ -87,7 +87,12 @@ final class AppModel {
             if activeState?.profileID == profile.id {
                 try manager.deactivate(source: .manual)
             } else {
-                try manager.activate(profileID: profile.id, mode: profile.mode, source: .manual)
+                try manager.activate(
+                    profileID: profile.id,
+                    mode: profile.mode,
+                    duration: profile.blockDuration,
+                    source: .manual
+                )
             }
         }
         didChangeBlocking()

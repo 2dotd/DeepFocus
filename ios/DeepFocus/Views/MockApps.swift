@@ -138,7 +138,7 @@ struct SampleAppPickerList: View {
         .safeAreaInset(edge: .bottom) {
             if !selectedIDs.isEmpty {
                 HStack {
-                    Text("\(selectedIDs.count) selected").font(.subheadline.weight(.semibold))
+                    Text("\(selectedIDs.count) selected").font(.subheadline)
                     Spacer()
                     Button("Clear", role: .destructive) { selectedIDs.removeAll() }
                 }
@@ -177,7 +177,7 @@ struct SampleAppPickerList: View {
                     .frame(width: 24)
 
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(category.title).font(.body.weight(.medium))
+                    Text(category.title)
                     Text(selectedInCategory > 0 ? LocalizedStringKey("\(selectedInCategory) of \(ids.count) selected") : "\(ids.count) apps")
                         .font(.caption)
                         .foregroundStyle(.secondary)

@@ -144,11 +144,11 @@ private struct ProfileRow: View {
                 .frame(width: 36, height: 36)
                 .background(.indigo.opacity(0.12), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
 
-            Text(profile.name).font(.headline)
+            Text(profile.name)
             Spacer()
             if isActive {
                 Text("Blocking")
-                    .font(.caption.bold())
+                    .font(.caption)
                     .padding(.horizontal, 8)
                     .padding(.vertical, 4)
                     .background(.indigo, in: Capsule())
@@ -172,7 +172,6 @@ private struct ActiveBanner: View {
                 .foregroundStyle(.indigo)
             VStack(alignment: .leading, spacing: 2) {
                 Text(state?.mode == .allowOnly ? LocalizedStringKey("Only \(profile.name) allowed") : "\(profile.name) is blocking")
-                    .font(.headline)
                 if let state {
                     detail(for: state)
                         .font(.caption)

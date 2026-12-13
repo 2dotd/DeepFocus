@@ -142,6 +142,16 @@
         }
       }
     },
+    "Block for": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chặn trong"
+          }
+        }
+      }
+    },
     "Blocking": {
       "localizations": {
         "vi": {
@@ -168,16 +178,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hủy"
-          }
-        }
-      }
-    },
-    "Choose Apps": {
-      "localizations": {
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chọn ứng dụng"
           }
         }
       }
@@ -332,6 +332,16 @@
         }
       }
     },
+    "Hide notification badges": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ẩn huy hiệu thông báo"
+          }
+        }
+      }
+    },
     "In app": {
       "localizations": {
         "vi": {
@@ -438,6 +448,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chỉ cho phép %@"
+          }
+        }
+      }
+    },
+    "Options": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tùy chọn"
           }
         }
       }
@@ -552,6 +572,16 @@
         }
       }
     },
+    "Show on Lock Screen": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiện trên màn hình khóa"
+          }
+        }
+      }
+    },
     "Social": {
       "localizations": {
         "vi": {
@@ -622,12 +652,42 @@
         }
       }
     },
+    "Until turned off": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đến khi tắt"
+          }
+        }
+      }
+    },
     "Uses Screen Time to restrict the apps you choose.": {
       "localizations": {
         "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "Dùng Thời gian sử dụng để giới hạn các ứng dụng bạn chọn."
+          }
+        }
+      }
+    },
+    "While this profile is blocking, a card on the Lock Screen shows which profile is on and how much time is left, so you can check it without unlocking your iPhone.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khi hồ sơ này đang chặn, một thẻ trên màn hình khóa sẽ hiện hồ sơ nào đang bật và còn bao lâu, để bạn xem nhanh mà không cần mở khóa iPhone."
+          }
+        }
+      }
+    },
+    "While this profile is blocking, the red badge counts on app icons are hidden, so unread numbers don't pull you back into distracting apps.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khi hồ sơ này đang chặn, các số đỏ trên biểu tượng ứng dụng sẽ bị ẩn, để số tin chưa đọc không kéo bạn quay lại các ứng dụng gây xao nhãng."
           }
         }
       }

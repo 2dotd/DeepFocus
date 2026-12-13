@@ -22,13 +22,6 @@ struct ChooseAppsView: View {
         }
     }
 
-    private var selectedCount: Int {
-        selection.applicationTokens.count
-            + selection.categoryTokens.count
-            + selection.webDomainTokens.count
-            + sampleAppIDs.count
-    }
-
     var body: some View {
         ScrollView {
             VStack(spacing: 20) {
@@ -40,7 +33,7 @@ struct ChooseAppsView: View {
                         .background(.indigo.opacity(0.14), in: Circle())
 
                     Text("Choose app to focus deeply")
-                        .font(.title2.bold())
+                        .font(.title2)
                         .multilineTextAlignment(.center)
                         .fixedSize(horizontal: false, vertical: true)
                 }
@@ -84,17 +77,6 @@ struct ChooseAppsView: View {
                 }
 
                 VStack(alignment: .leading, spacing: 14) {
-                    HStack {
-                        Text("Apps")
-                            .font(.headline)
-                        Spacer()
-                        if selectedCount > 0 {
-                            Text("\(selectedCount) selected")
-                                .font(.subheadline)
-                                .foregroundStyle(.secondary)
-                        }
-                    }
-
                     // Home-screen style grid: "Add Apps" first, then each chosen app.
                     LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 4), spacing: 16) {
                         AddAppsTile { isAppPickerPresented = true }
@@ -190,7 +172,7 @@ private struct AddAppsTile: View {
                             .stroke(Color.indigo.opacity(0.35), style: StrokeStyle(lineWidth: 1.5, dash: [5]))
                     )
                 Text("Add Apps")
-                    .font(.caption.weight(.medium))
+                    .font(.caption)
                     .foregroundStyle(.primary)
                     .lineLimit(1)
             }
@@ -263,7 +245,6 @@ private struct ModeSelectionRow: View {
                     .frame(width: 24)
 
                 Text(title)
-                    .font(.body)
                     .foregroundStyle(.primary)
 
                 Spacer()

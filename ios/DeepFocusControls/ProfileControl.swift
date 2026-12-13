@@ -13,7 +13,7 @@ struct ProfileControlConfiguration: ControlConfigurationIntent {
     @Parameter(title: "Mode", default: .block)
     var mode: BlockModeOption
 
-    @Parameter(title: "Block for", default: .untilTurnedOff)
+    @Parameter(title: "Block for", default: .profileSetting)
     var duration: BlockDurationOption
 }
 
@@ -27,7 +27,7 @@ struct ToggleProfileIntent: SetValueIntent {
     @Parameter(title: "Mode", default: .block)
     var mode: BlockModeOption
 
-    @Parameter(title: "Block for", default: .untilTurnedOff)
+    @Parameter(title: "Block for", default: .profileSetting)
     var duration: BlockDurationOption
 
     @Parameter(title: "Blocking")
@@ -43,11 +43,12 @@ struct ToggleProfileIntent: SetValueIntent {
 
     func perform() async throws -> some IntentResult {
         guard let profile else { return .result() }
+        let stored = try UserDefaultsFocusProfileRepository().get(id: profile.id)
         try FocusManager.live().setEnabled(
             value,
             profileID: profile.id,
             mode: mode.blockMode,
-            duration: duration.interval,
+            duration: duration.interval(profileDuration: stored?.blockDuration),
             source: .controlCenter
         )
         return .result()

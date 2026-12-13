@@ -7,6 +7,11 @@ import Foundation
 /// apps the user picked, only pass them to ManagedSettings.
 public struct FocusProfile: Identifiable, Codable, Equatable {
     public static let defaultIconName = "moon.fill"
+    /// "Block for" choices in seconds; `nil` = until turned off.
+    /// DeviceActivity needs ≥ 15 minutes, so that's the shortest timed option.
+    public static let durationPresets: [TimeInterval?] = [
+        nil, 15 * 60, 30 * 60, 45 * 60, 60 * 60, 2 * 60 * 60, 3 * 60 * 60, 4 * 60 * 60,
+    ]
 
     public var id: UUID
     public var name: String
@@ -14,6 +19,12 @@ public struct FocusProfile: Identifiable, Codable, Equatable {
     public var mode: BlockMode
     public var selection: FamilyActivitySelection
     public var sampleAppIDs: Set<String>
+    /// How long a session lasts when started; `nil` = until turned off.
+    public var blockDuration: TimeInterval?
+    /// Options sheet: show the active session on the Lock Screen.
+    public var showOnLockScreen: Bool
+    /// Options sheet: hide app badges while this profile is active.
+    public var hidesNotificationBadges: Bool
     public var createdAt: Date
     public var updatedAt: Date
 
@@ -24,6 +35,9 @@ public struct FocusProfile: Identifiable, Codable, Equatable {
         mode: BlockMode = .block,
         selection: FamilyActivitySelection = FamilyActivitySelection(),
         sampleAppIDs: Set<String> = [],
+        blockDuration: TimeInterval? = nil,
+        showOnLockScreen: Bool = false,
+        hidesNotificationBadges: Bool = false,
         createdAt: Date = Date(),
         updatedAt: Date = Date()
     ) {
@@ -33,12 +47,16 @@ public struct FocusProfile: Identifiable, Codable, Equatable {
         self.mode = mode
         self.selection = selection
         self.sampleAppIDs = sampleAppIDs
+        self.blockDuration = blockDuration
+        self.showOnLockScreen = showOnLockScreen
+        self.hidesNotificationBadges = hidesNotificationBadges
         self.createdAt = createdAt
         self.updatedAt = updatedAt
     }
 
     private enum CodingKeys: String, CodingKey {
-        case id, name, iconName, mode, selection, sampleAppIDs, createdAt, updatedAt
+        case id, name, iconName, mode, selection, sampleAppIDs, blockDuration
+        case showOnLockScreen, hidesNotificationBadges, createdAt, updatedAt
     }
 
     public init(from decoder: Decoder) throws {
@@ -49,6 +67,9 @@ public struct FocusProfile: Identifiable, Codable, Equatable {
         mode = try container.decodeIfPresent(BlockMode.self, forKey: .mode) ?? .block
         selection = try container.decode(FamilyActivitySelection.self, forKey: .selection)
         sampleAppIDs = try container.decodeIfPresent(Set<String>.self, forKey: .sampleAppIDs) ?? []
+        blockDuration = try container.decodeIfPresent(TimeInterval.self, forKey: .blockDuration)
+        showOnLockScreen = try container.decodeIfPresent(Bool.self, forKey: .showOnLockScreen) ?? false
+        hidesNotificationBadges = try container.decodeIfPresent(Bool.self, forKey: .hidesNotificationBadges) ?? false
         createdAt = try container.decode(Date.self, forKey: .createdAt)
         updatedAt = try container.decode(Date.self, forKey: .updatedAt)
     }

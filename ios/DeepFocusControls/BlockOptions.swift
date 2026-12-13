@@ -31,6 +31,8 @@ enum BlockModeOption: String, AppEnum {
 
 /// "Block for". iOS's DeviceActivity needs ≥ 15 min, so that's the shortest.
 enum BlockDurationOption: String, AppEnum {
+    /// Use the "Block for" set on the profile in the app.
+    case profileSetting
     case untilTurnedOff
     case minutes15
     case minutes30
@@ -42,6 +44,7 @@ enum BlockDurationOption: String, AppEnum {
 
     static let typeDisplayRepresentation: TypeDisplayRepresentation = "Duration"
     static let caseDisplayRepresentations: [BlockDurationOption: DisplayRepresentation] = [
+        .profileSetting: "Profile setting",
         .untilTurnedOff: "Until turned off",
         .minutes15: "15 minutes",
         .minutes30: "30 minutes",
@@ -53,8 +56,10 @@ enum BlockDurationOption: String, AppEnum {
     ]
 
     /// `nil` = block until the user turns the control off.
-    var interval: TimeInterval? {
+    /// For `.profileSetting`, pass the profile's own duration.
+    func interval(profileDuration: TimeInterval?) -> TimeInterval? {
         switch self {
+        case .profileSetting: return profileDuration
         case .untilTurnedOff: return nil
         case .minutes15: return 15 * 60
         case .minutes30: return 30 * 60

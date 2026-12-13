@@ -83,12 +83,13 @@ final class FocusProfileRepositoryTests: XCTestCase {
     }
 
     func testProfileIconAndModeRoundTripAndLegacyDefaults() throws {
-        let profile = FocusProfile(name: "Reading", iconName: "book.fill", mode: .allowOnly)
+        let profile = FocusProfile(name: "Reading", iconName: "book.fill", mode: .allowOnly, blockDuration: 45 * 60)
         try repository.save(profile)
 
         let loaded = try XCTUnwrap(try repository.get(id: profile.id))
         XCTAssertEqual(loaded.iconName, "book.fill")
         XCTAssertEqual(loaded.mode, .allowOnly)
+        XCTAssertEqual(loaded.blockDuration, 45 * 60)
 
         let selectionData = try JSONEncoder().encode(profile.selection)
         let selectionJSON = try XCTUnwrap(String(data: selectionData, encoding: .utf8))
@@ -96,6 +97,9 @@ final class FocusProfileRepositoryTests: XCTestCase {
         let decoded = try JSONDecoder().decode(FocusProfile.self, from: Data(legacyJSON.utf8))
         XCTAssertEqual(decoded.iconName, FocusProfile.defaultIconName)
         XCTAssertEqual(decoded.mode, .block)
+        XCTAssertNil(decoded.blockDuration)
+        XCTAssertFalse(decoded.showOnLockScreen)
+        XCTAssertFalse(decoded.hidesNotificationBadges)
     }
 
     func testEventsAreNewestFirstAndCapped() throws {
