@@ -144,12 +144,7 @@ private struct ProfileRow: View {
                 .frame(width: 36, height: 36)
                 .background(.indigo.opacity(0.12), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
 
-            VStack(alignment: .leading, spacing: 4) {
-                Text(profile.name).font(.headline)
-                summary
-                    .font(.subheadline)
-                    .foregroundStyle(profile.isEmpty ? .orange : .secondary)
-            }
+            Text(profile.name).font(.headline)
             Spacer()
             if isActive {
                 Text("Blocking")
@@ -163,15 +158,6 @@ private struct ProfileRow: View {
         .contentShape(Rectangle())
     }
 
-    /// "Block app from · 3 apps · 1 websites", built from localizable parts.
-    private var summary: Text {
-        var parts: [Text] = [Text(profile.mode == .allowOnly ? LocalizedStringKey("Allow app from") : "Block app from")]
-        if profile.isEmpty { parts.append(Text("No apps selected")) }
-        if profile.applicationCount > 0 { parts.append(Text("\(profile.applicationCount) apps")) }
-        if profile.categoryCount > 0 { parts.append(Text("\(profile.categoryCount) categories")) }
-        if profile.webDomainCount > 0 { parts.append(Text("\(profile.webDomainCount) websites")) }
-        return parts.dropFirst().reduce(parts[0]) { Text("\($0) · \($1)") }
-    }
 }
 
 private struct ActiveBanner: View {

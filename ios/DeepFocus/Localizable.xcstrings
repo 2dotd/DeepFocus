@@ -32,16 +32,6 @@
         }
       }
     },
-    "%lld categories": {
-      "localizations": {
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld danh mục"
-          }
-        }
-      }
-    },
     "%lld of %lld selected": {
       "localizations": {
         "vi": {
@@ -58,16 +48,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Đã chọn %lld"
-          }
-        }
-      }
-    },
-    "%lld websites": {
-      "localizations": {
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld trang web"
           }
         }
       }
@@ -418,16 +398,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Không có ứng dụng nào khớp \"%@\""
-          }
-        }
-      }
-    },
-    "No apps selected": {
-      "localizations": {
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chưa chọn app"
           }
         }
       }
