@@ -52,6 +52,7 @@ targets:
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         DeepFocusAppGroup: $(APP_GROUP_ID)
         CFBundleLocalizations: [en, vi]
+        NSFaceIDUsageDescription: DeepFocus uses Face ID to confirm before it starts blocking apps.
         UILaunchScreen: {}
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait

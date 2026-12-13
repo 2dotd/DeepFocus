@@ -12,7 +12,7 @@ struct AuthorizationView: View {
 
             Image(systemName: "moon.circle.fill")
                 .font(.system(size: 72))
-                .foregroundStyle(.indigo)
+                .foregroundStyle(.blue)
 
             VStack(spacing: 8) {
                 Text("DeepFocus")

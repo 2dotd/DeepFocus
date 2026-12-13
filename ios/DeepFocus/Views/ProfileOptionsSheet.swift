@@ -25,7 +25,7 @@ struct ProfileOptionsSheet: View {
                     Text("While this profile is blocking, the red badge counts on app icons are hidden, so unread numbers don't pull you back into distracting apps.")
                 }
             }
-            .tint(.indigo)
+            .tint(.blue)
             .navigationTitle("Options")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {

@@ -212,6 +212,16 @@
         }
       }
     },
+    "Create a profile to choose which apps to block when you need to focus.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tạo một hồ sơ để chọn những ứng dụng cần chặn khi bạn muốn tập trung."
+          }
+        }
+      }
+    },
     "Dark": {
       "localizations": {
         "vi": {
@@ -402,6 +412,16 @@
         }
       }
     },
+    "No Profiles Yet": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có hồ sơ nào"
+          }
+        }
+      }
+    },
     "No apps match \"%@\"": {
       "localizations": {
         "vi": {
@@ -472,6 +492,16 @@
         }
       }
     },
+    "Profile": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hồ sơ"
+          }
+        }
+      }
+    },
     "Profile name": {
       "localizations": {
         "vi": {
@@ -488,6 +518,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Không tìm thấy hồ sơ"
+          }
+        }
+      }
+    },
+    "Quick Start": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bắt đầu nhanh"
           }
         }
       }
@@ -612,12 +652,32 @@
         }
       }
     },
+    "Start %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bắt đầu %@"
+          }
+        }
+      }
+    },
     "Start and stop blocking from Control Center.": {
       "localizations": {
         "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "Bật, tắt chặn ngay từ Trung tâm điều khiển."
+          }
+        }
+      }
+    },
+    "Start with Face ID": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bắt đầu bằng Face ID"
           }
         }
       }

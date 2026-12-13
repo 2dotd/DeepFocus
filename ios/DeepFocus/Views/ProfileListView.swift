@@ -1,4 +1,5 @@
 import DeepFocusKit
+import LocalAuthentication
 import SwiftUI
 
 struct ProfileListView: View {
@@ -22,6 +23,10 @@ struct ProfileListView: View {
                     }
                 }
 
+                if !model.profiles.isEmpty {
+                    QuickStartSection()
+                }
+
                 Section {
                     ForEach(model.profiles) { profile in
                         NavigationLink(value: profile.id) {
@@ -34,7 +39,7 @@ struct ProfileListView: View {
                             Button(model.activeState?.profileID == profile.id ? LocalizedStringKey("Stop") : "Start") {
                                 model.toggleManually(profile)
                             }
-                            .tint(.indigo)
+                            .tint(.blue)
                         }
                     }
                     .onDelete { offsets in
@@ -45,10 +50,18 @@ struct ProfileListView: View {
             // Keep the last row scrollable above the floating button.
             .contentMargins(.bottom, 88, for: .scrollContent)
             .contentMargins(.top, 8, for: .scrollContent)
+            .overlay {
+                if model.profiles.isEmpty {
+                    EmptyProfilesView(onAdd: startCreating)
+                }
+            }
             .overlay(alignment: .bottomTrailing) {
-                AddProfileFloatingButton(action: startCreating)
-                    .padding(.trailing, 20)
-                    .padding(.bottom, 24)
+                // The empty state has its own Add button; avoid showing two.
+                if !model.profiles.isEmpty {
+                    AddProfileFloatingButton(action: startCreating)
+                        .padding(.trailing, 20)
+                        .padding(.bottom, 24)
+                }
             }
             // Custom title instead of the system large title, which keeps an
             // empty navigation-bar row above it when there are no bar buttons.
@@ -62,7 +75,7 @@ struct ProfileListView: View {
                     } label: {
                         Image(systemName: "person.crop.circle.fill")
                             .font(.system(size: 32))
-                            .foregroundStyle(.indigo)
+                            .foregroundStyle(.blue)
                     }
                     .accessibilityLabel("Settings")
                 }
@@ -114,6 +127,101 @@ struct ProfileListView: View {
     }
 }
 
+/// Pick a profile, then confirm with Face ID to start it for its "Block for" time.
+private struct QuickStartSection: View {
+    @Environment(AppModel.self) private var model
+    @Environment(\.locale) private var locale
+    @AppStorage("deepfocus.quickStartProfileID") private var selectedID = ""
+    @State private var isAuthenticating = false
+
+    private var biometryIcon: String {
+        let context = LAContext()
+        _ = context.canEvaluatePolicy(.deviceOwnerAuthenticationWithBiometrics, error: nil)
+        switch context.biometryType {
+        case .touchID: return "touchid"
+        case .opticID: return "opticid"
+        default: return "faceid"
+        }
+    }
+
+    /// Falls back to the first profile if the saved one was deleted.
+    private var selected: FocusProfile? {
+        model.profiles.first { $0.id.uuidString == selectedID } ?? model.profiles.first
+    }
+
+    var body: some View {
+        Section {
+            Picker(selection: Binding(
+                get: { selected?.id.uuidString ?? "" },
+                set: { selectedID = $0 }
+            )) {
+                ForEach(model.profiles) { profile in
+                    Label(profile.name, systemImage: profile.iconName).tag(profile.id.uuidString)
+                }
+            } label: {
+                Text("Profile")
+            }
+            .pickerStyle(.menu)
+            .tint(.blue)
+
+            if let selected {
+                LabeledContent("Block for") {
+                    blockDurationText(selected.blockDuration, locale: locale)
+                }
+
+                let isActive = model.activeState?.profileID == selected.id
+                Button {
+                    start(selected)
+                } label: {
+                    Label(isActive ? LocalizedStringKey("Blocking") : "Start with Face ID",
+                          systemImage: isActive ? "checkmark.circle.fill" : biometryIcon)
+                        .foregroundStyle(.white)
+                        .frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.borderedProminent)
+                .controlSize(.large)
+                .tint(.blue)
+                .disabled(isActive || isAuthenticating)
+                .listRowInsets(EdgeInsets(top: 12, leading: 16, bottom: 12, trailing: 16))
+            }
+        } header: {
+            Text("Quick Start")
+        }
+    }
+
+    private func start(_ profile: FocusProfile) {
+        var reason = LocalizedStringResource("Start \(profile.name)")
+        reason.locale = locale
+        isAuthenticating = true
+        Task {
+            await model.startWithFaceID(profile, reason: String(localized: reason))
+            isAuthenticating = false
+        }
+    }
+}
+
+/// Shown when there are no profiles yet.
+private struct EmptyProfilesView: View {
+    let onAdd: () -> Void
+
+    var body: some View {
+        ContentUnavailableView {
+            Label("No Profiles Yet", systemImage: "moon.zzz")
+        } description: {
+            Text("Create a profile to choose which apps to block when you need to focus.")
+        } actions: {
+            Button(action: onAdd) {
+                Label("Add Profile", systemImage: "plus")
+            }
+            .buttonStyle(.borderedProminent)
+            .tint(.blue)
+        }
+        // Match the header and list background instead of plain white.
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(Color(.systemGroupedBackground))
+    }
+}
+
 /// Circular "+" button floating above the list, bottom-right.
 private struct AddProfileFloatingButton: View {
     let action: () -> Void
@@ -124,8 +232,8 @@ private struct AddProfileFloatingButton: View {
                 .font(.system(size: 24, weight: .semibold))
                 .foregroundStyle(.white)
                 .frame(width: 60, height: 60)
-                .background(Color.indigo.gradient, in: Circle())
-                .shadow(color: .indigo.opacity(0.35), radius: 10, y: 5)
+                .background(Color.blue.gradient, in: Circle())
+                .shadow(color: .blue.opacity(0.35), radius: 10, y: 5)
         }
         .buttonStyle(.plain)
         .accessibilityLabel("Add Profile")
@@ -140,9 +248,9 @@ private struct ProfileRow: View {
         HStack(spacing: 12) {
             Image(systemName: profile.iconName)
                 .font(.title3)
-                .foregroundStyle(.indigo)
+                .foregroundStyle(.blue)
                 .frame(width: 36, height: 36)
-                .background(.indigo.opacity(0.12), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+                .background(.blue.opacity(0.12), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
 
             Text(profile.name)
             Spacer()
@@ -151,7 +259,7 @@ private struct ProfileRow: View {
                     .font(.caption)
                     .padding(.horizontal, 8)
                     .padding(.vertical, 4)
-                    .background(.indigo, in: Capsule())
+                    .background(.blue, in: Capsule())
                     .foregroundStyle(.white)
             }
         }
@@ -169,7 +277,7 @@ private struct ActiveBanner: View {
         HStack(spacing: 12) {
             Image(systemName: profile.iconName)
                 .font(.title2)
-                .foregroundStyle(.indigo)
+                .foregroundStyle(.blue)
             VStack(alignment: .leading, spacing: 2) {
                 Text(state?.mode == .allowOnly ? LocalizedStringKey("Only \(profile.name) allowed") : "\(profile.name) is blocking")
                 if let state {

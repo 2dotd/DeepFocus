@@ -106,7 +106,7 @@ struct ProfileControl: ControlWidget {
                         : (isOn ? "moon.fill" : "moon")
                 )
             }
-            .tint(.indigo)
+            .tint(.blue)
         }
         .displayName("DeepFocus Profile")
         .description("Start or stop blocking the apps in a DeepFocus profile.")

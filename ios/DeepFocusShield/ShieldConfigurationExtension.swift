@@ -38,12 +38,12 @@ final class ShieldConfigurationExtension: ShieldConfigurationDataSource {
 
         return ShieldConfiguration(
             backgroundBlurStyle: .systemUltraThinMaterial,
-            backgroundColor: .systemIndigo.withAlphaComponent(0.15),
+            backgroundColor: .systemBlue.withAlphaComponent(0.15),
             icon: UIImage(systemName: "moon.fill"),
             title: ShieldConfiguration.Label(text: "Stay focused", color: .label),
             subtitle: ShieldConfiguration.Label(text: subtitle, color: .secondaryLabel),
             primaryButtonLabel: ShieldConfiguration.Label(text: "Close", color: .white),
-            primaryButtonBackgroundColor: .systemIndigo
+            primaryButtonBackgroundColor: .systemBlue
         )
     }
 

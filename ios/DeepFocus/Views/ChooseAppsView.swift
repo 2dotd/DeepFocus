@@ -28,9 +28,9 @@ struct ChooseAppsView: View {
                 VStack(spacing: 10) {
                     Image(systemName: "app.badge.checkmark")
                         .font(.system(size: 30, weight: .semibold))
-                        .foregroundStyle(.indigo)
+                        .foregroundStyle(.blue)
                         .frame(width: 60, height: 60)
-                        .background(.indigo.opacity(0.14), in: Circle())
+                        .background(.blue.opacity(0.14), in: Circle())
 
                     Text("Choose app to focus deeply")
                         .font(.title2)
@@ -161,15 +161,15 @@ private struct AddAppsTile: View {
             VStack(spacing: 6) {
                 Image(systemName: "plus")
                     .font(.title2.weight(.semibold))
-                    .foregroundStyle(.indigo)
+                    .foregroundStyle(.blue)
                     .frame(width: 60, height: 60)
                     .background(
-                        Color.indigo.opacity(0.12),
+                        Color.blue.opacity(0.12),
                         in: RoundedRectangle(cornerRadius: 14, style: .continuous)
                     )
                     .overlay(
                         RoundedRectangle(cornerRadius: 14, style: .continuous)
-                            .stroke(Color.indigo.opacity(0.35), style: StrokeStyle(lineWidth: 1.5, dash: [5]))
+                            .stroke(Color.blue.opacity(0.35), style: StrokeStyle(lineWidth: 1.5, dash: [5]))
                     )
                 Text("Add Apps")
                     .font(.caption)
@@ -252,7 +252,7 @@ private struct ModeSelectionRow: View {
                 if isSelected {
                     Image(systemName: "checkmark")
                         .font(.body.weight(.semibold))
-                        .foregroundStyle(.indigo)
+                        .foregroundStyle(.blue)
                 }
             }
             .padding(.horizontal, 16)

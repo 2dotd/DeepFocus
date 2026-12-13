@@ -27,9 +27,9 @@ struct ProfileDetailView: View {
                         VStack(spacing: 12) {
                             Image(systemName: profile.iconName)
                                 .font(.system(size: 40, weight: .semibold))
-                                .foregroundStyle(.indigo)
+                                .foregroundStyle(.blue)
                                 .frame(width: 92, height: 92)
-                                .background(.indigo.opacity(0.14), in: Circle())
+                                .background(.blue.opacity(0.14), in: Circle())
 
                             Text(profile.name)
                                 .font(.title)
@@ -41,7 +41,7 @@ struct ProfileDetailView: View {
                                 isEditingInfo = true
                             }
                             .font(.subheadline)
-                            .foregroundStyle(.indigo)
+                            .foregroundStyle(.blue)
                         }
                         .padding(.top, 20)
 
@@ -58,8 +58,10 @@ struct ProfileDetailView: View {
 
                                             if profile.isEmpty {
                                                 HStack(spacing: 6) {
-                                                    Image(systemName: "app")
-                                                        .font(.subheadline)
+                                                    // Plain gray tile, no outline.
+                                                    RoundedRectangle(cornerRadius: 5, style: .continuous)
+                                                        .fill(Color(.systemGray4))
+                                                        .frame(width: 20, height: 20)
                                                     Text("None app")
                                                         .font(.subheadline)
                                                 }
@@ -256,9 +258,9 @@ private struct BlockDurationCard: View {
         HStack(spacing: 12) {
             Image(systemName: "timer")
                 .font(.body.weight(.semibold))
-                .foregroundStyle(.indigo)
+                .foregroundStyle(.blue)
                 .frame(width: 28, height: 28)
-                .background(.indigo.opacity(0.12), in: RoundedRectangle(cornerRadius: 8, style: .continuous))
+                .background(.blue.opacity(0.12), in: RoundedRectangle(cornerRadius: 8, style: .continuous))
 
             Text("Block for")
 
@@ -277,7 +279,7 @@ private struct BlockDurationCard: View {
                         .font(.caption.weight(.semibold))
                 }
                 .font(.subheadline)
-                .foregroundStyle(.indigo)
+                .foregroundStyle(.blue)
             }
         }
         .padding()
@@ -288,11 +290,8 @@ private struct BlockDurationCard: View {
         )
     }
 
-    /// "Until turned off", "30 minutes", "2 hours" in the app's language.
     private func label(for preset: TimeInterval?) -> Text {
-        guard let preset else { return Text("Until turned off") }
-        let style = Duration.UnitsFormatStyle(allowedUnits: [.hours, .minutes], width: .wide).locale(locale)
-        return Text(Duration.seconds(preset).formatted(style))
+        blockDurationText(preset, locale: locale)
     }
 }
 
@@ -390,9 +389,9 @@ struct ProfileInfoBottomSheet: View {
                 VStack(spacing: 20) {
                     Image(systemName: iconName)
                         .font(.system(size: 36, weight: .semibold))
-                        .foregroundStyle(.indigo)
+                        .foregroundStyle(.blue)
                         .frame(width: 80, height: 80)
-                        .background(.indigo.opacity(0.14), in: Circle())
+                        .background(.blue.opacity(0.14), in: Circle())
                         .frame(maxWidth: .infinity, alignment: .center)
 
                     TextField("Profile name", text: $name)

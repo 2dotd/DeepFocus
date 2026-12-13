@@ -1,6 +1,7 @@
 import DeepFocusKit
 import FamilyControls
 import Foundation
+import LocalAuthentication
 import Observation
 
 @MainActor
@@ -94,6 +95,29 @@ final class AppModel {
                     source: .manual
                 )
             }
+        }
+        didChangeBlocking()
+    }
+
+    /// Asks for Face ID (falling back to the passcode), then starts the
+    /// profile for its "Block for" duration. Cancelling does nothing.
+    func startWithFaceID(_ profile: FocusProfile, reason: String) async {
+        let context = LAContext()
+        do {
+            try await context.evaluatePolicy(.deviceOwnerAuthentication, localizedReason: reason)
+        } catch let error as LAError where [.userCancel, .appCancel, .systemCancel].contains(error.code) {
+            return
+        } catch {
+            errorMessage = error.localizedDescription
+            return
+        }
+        perform {
+            try manager.activate(
+                profileID: profile.id,
+                mode: profile.mode,
+                duration: profile.blockDuration,
+                source: .manual
+            )
         }
         didChangeBlocking()
     }

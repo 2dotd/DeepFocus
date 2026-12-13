@@ -27,6 +27,8 @@
 	<string>$(CURRENT_PROJECT_VERSION)</string>
 	<key>DeepFocusAppGroup</key>
 	<string>$(APP_GROUP_ID)</string>
+	<key>NSFaceIDUsageDescription</key>
+	<string>DeepFocus uses Face ID to confirm before it starts blocking apps.</string>
 	<key>UILaunchScreen</key>
 	<dict/>
 	<key>UISupportedInterfaceOrientations</key>

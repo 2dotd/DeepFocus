@@ -20,7 +20,7 @@ struct SettingsSheet: View {
                                 if language == option {
                                     Image(systemName: "checkmark")
                                         .font(.body.weight(.semibold))
-                                        .foregroundStyle(.indigo)
+                                        .foregroundStyle(.blue)
                                 }
                             }
                             .contentShape(Rectangle())

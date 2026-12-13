@@ -167,13 +167,13 @@ struct SampleAppPickerList: View {
                 } label: {
                     Image(systemName: checkIcon(selected: selectedInCategory, total: ids.count))
                         .font(.title3)
-                        .foregroundStyle(selectedInCategory > 0 ? .indigo : .secondary)
+                        .foregroundStyle(selectedInCategory > 0 ? .blue : .secondary)
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel(Text("Select all \(Text(category.title))"))
 
                 Image(systemName: category.systemImage)
-                    .foregroundStyle(.indigo)
+                    .foregroundStyle(.blue)
                     .frame(width: 24)
 
                 VStack(alignment: .leading, spacing: 2) {
@@ -216,7 +216,7 @@ struct SampleAppPickerList: View {
                 Spacer()
                 Image(systemName: isSelected ? "checkmark.circle.fill" : "circle")
                     .font(.title3)
-                    .foregroundStyle(isSelected ? .indigo : .secondary)
+                    .foregroundStyle(isSelected ? .blue : .secondary)
             }
             .contentShape(Rectangle())
         }

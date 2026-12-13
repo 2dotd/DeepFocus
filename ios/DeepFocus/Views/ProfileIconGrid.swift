@@ -30,7 +30,7 @@ struct ProfileIconGrid: View {
                         .foregroundStyle(isSelected ? .white : .primary)
                         .frame(width: 44, height: 44)
                         .background(
-                            isSelected ? Color.indigo : Color(.tertiarySystemFill),
+                            isSelected ? Color.blue : Color(.tertiarySystemFill),
                             in: RoundedRectangle(cornerRadius: 12, style: .continuous)
                         )
                 }
